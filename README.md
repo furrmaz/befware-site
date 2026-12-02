@@ -7,4 +7,6 @@ Befware'in kurumsal sitesi. Tamamen statik (HTML + CSS + birkaç satır JS), Git
 - `videos/`: tanıtım videoları ve kapak görselleri
 - `CNAME`: özel alan adı (befware.com.tr)
 
+Sitedeki uygulamalar: Temelim, Asistena, CommerceOS, Plan Hane, SahaNabız, Yük Sıra, Ürün Avcısı.
+
 Yeni uygulama eklemek için `index.html` içindeki `<article class="app">` bloklarından birini kopyalayın.
